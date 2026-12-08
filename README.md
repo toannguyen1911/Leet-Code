@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/toannguyen1911/Leet-Code/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
+| [2256-minimum-average-difference](https://github.com/toannguyen1911/Leet-Code/tree/main/2256-minimum-average-difference/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/toannguyen1911/Leet-Code/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -69,4 +70,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/toannguyen1911/Leet-Code/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/toannguyen1911/Leet-Code/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/toannguyen1911/Leet-Code/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
