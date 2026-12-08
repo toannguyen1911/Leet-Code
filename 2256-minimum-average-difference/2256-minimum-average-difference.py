@@ -11,8 +11,8 @@ class Solution:
         n = len(nums);
         prefix = 0;
         
-        for i in range(n):
-            prefix += nums[i];
+        for i, num in enumerate(nums):
+            prefix += num;
             left_avg = prefix // (i +1);
             right_avg = (total - prefix) // (n - i - 1) if i < n -1 else 0;
 
@@ -21,5 +21,8 @@ class Solution:
             if diff < min_diff:
                 min_diff = diff;
                 res = i;
+
+                if diff == 0:
+                    break;
 
         return res;
