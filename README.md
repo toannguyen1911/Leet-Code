@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/toannguyen1911/Leet-Code/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
 | [2256-minimum-average-difference](https://github.com/toannguyen1911/Leet-Code/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/toannguyen1911/Leet-Code/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/toannguyen1911/Leet-Code/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -36,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/toannguyen1911/Leet-Code/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/toannguyen1911/Leet-Code/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,4 +76,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/toannguyen1911/Leet-Code/tree/main/2256-minimum-average-difference/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/toannguyen1911/Leet-Code/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
