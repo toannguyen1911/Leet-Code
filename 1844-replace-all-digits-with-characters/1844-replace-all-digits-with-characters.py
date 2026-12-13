@@ -10,7 +10,6 @@ class Solution:
         for i in range(n):
             c = s[i];
             if i %2 != 0:
-                print(s[i -1], c);
                 c = chr(ord(s[i -1]) + int(c));
             res += c;
 
