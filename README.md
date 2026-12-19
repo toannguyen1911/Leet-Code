@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/toannguyen1911/Leet-Code/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/toannguyen1911/Leet-Code/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/toannguyen1911/Leet-Code/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/toannguyen1911/Leet-Code/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/toannguyen1911/Leet-Code/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -29,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/toannguyen1911/Leet-Code/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/toannguyen1911/Leet-Code/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/toannguyen1911/Leet-Code/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/toannguyen1911/Leet-Code/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/toannguyen1911/Leet-Code/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/toannguyen1911/Leet-Code/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/toannguyen1911/Leet-Code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -69,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/toannguyen1911/Leet-Code/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/toannguyen1911/Leet-Code/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/toannguyen1911/Leet-Code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
